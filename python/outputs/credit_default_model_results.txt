@@ -1,0 +1,23 @@
+BANKING CREDIT CARD DEFAULT PREDICTION
+=============================================
+Total usable records: 30000
+Training records: 24000
+Testing records: 6000
+Accuracy: 67.97%
+Precision: 36.72%
+Recall: 62.02%
+F1 Score: 46.13%
+
+Confusion Matrix:
+[[3255 1418]
+ [ 504  823]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+ Non-default       0.87      0.70      0.77      4673
+     Default       0.37      0.62      0.46      1327
+
+    accuracy                           0.68      6000
+   macro avg       0.62      0.66      0.62      6000
+weighted avg       0.76      0.68      0.70      6000

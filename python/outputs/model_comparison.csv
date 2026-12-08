@@ -1,0 +1,5 @@
+Metric,Logistic Regression,Random Forest
+Accuracy,68.0,77.77
+Precision,37.0,49.78
+Recall,62.0,59.61
+F1 Score,46.0,54.25

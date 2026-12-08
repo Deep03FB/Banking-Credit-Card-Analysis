@@ -1,0 +1,24 @@
+BANKING CREDIT DEFAULT MODEL COMPARISON
+==================================================
+
+Accuracy:
+Logistic Regression: 68.00%
+Random Forest: 77.77%
+
+Precision:
+Logistic Regression: 37.00%
+Random Forest: 49.78%
+
+Recall:
+Logistic Regression: 62.00%
+Random Forest: 59.61%
+
+F1 Score:
+Logistic Regression: 46.00%
+Random Forest: 54.25%
+
+CONCLUSION
+------------------------------
+Random Forest has higher accuracy and F1 score.
+Logistic Regression has slightly higher default-class recall.
+Model selection should consider the cost of missed defaults as well as overall performance.

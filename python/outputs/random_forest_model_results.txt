@@ -1,0 +1,36 @@
+RANDOM FOREST CREDIT DEFAULT MODEL
+=============================================
+Total records: 30000
+Usable records: 30000
+Features: 23
+Accuracy: 77.77%
+Precision: 49.78%
+Recall: 59.61%
+F1 Score: 54.25%
+
+Confusion Matrix:
+[[3875  798]
+ [ 536  791]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+ Non-default       0.88      0.83      0.85      4673
+     Default       0.50      0.60      0.54      1327
+
+    accuracy                           0.78      6000
+   macro avg       0.69      0.71      0.70      6000
+weighted avg       0.79      0.78      0.78      6000
+
+
+Top 10 Important Features:
+PAY_0: 0.2222
+PAY_2: 0.0900
+PAY_3: 0.0543
+LIMIT_BAL: 0.0516
+PAY_4: 0.0507
+PAY_AMT2: 0.0446
+BILL_AMT1: 0.0433
+PAY_AMT1: 0.0423
+PAY_AMT3: 0.0377
+PAY_6: 0.0357
